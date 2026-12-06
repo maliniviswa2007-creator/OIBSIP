@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1>Temperature Converter</h1>
+    <p class="sub">Convert between Celsius, Fahrenheit and Kelvin.</p>
+
+    <form id="converter" novalidate>
+      <label for="temp">Temperature</label>
+      <input type="text" id="temp" inputmode="decimal" placeholder="Enter a number, e.g. 25" autocomplete="off">
+
+      <label for="unit">Convert from</label>
+      <select id="unit">
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+
+      <p id="error" class="error" role="alert"></p>
+
+      <button type="submit" class="btn">Convert</button>
+    </form>
+
+    <section id="results" class="results" hidden aria-live="polite">
+      <div class="result"><span class="value" id="out-c"></span><span class="label">Celsius</span></div>
+      <div class="result"><span class="value" id="out-f"></span><span class="label">Fahrenheit</span></div>
+      <div class="result"><span class="value" id="out-k"></span><span class="label">Kelvin</span></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
